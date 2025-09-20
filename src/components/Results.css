@@ -1,0 +1,51 @@
+/* src/components/Results.css */
+
+.results-container {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto; /* Center the container */
+}
+
+.results-title, .clauses-title {
+  text-align: center;
+  color: #343a40;
+  margin-bottom: 32px;
+}
+
+.summary-card {
+  background-color: #e9ecef; /* A slightly different background for emphasis */
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.summary-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.key-clauses-grid {
+  display: grid;
+  /* This creates a responsive grid. It will fit as many 300px columns as it can. */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px; /* The space between the cards */
+}
+
+.result-card {
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Subtle shadow effect */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.result-card:hover {
+  transform: translateY(-5px); /* Lift the card on hover */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.result-card h4 {
+  margin-top: 0;
+  color: #007bff; /* Use the primary blue for card titles */
+}
